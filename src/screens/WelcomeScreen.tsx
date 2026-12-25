@@ -11,10 +11,7 @@ export function WelcomeScreen({ onComplete }: { onComplete: (name: string) => vo
 
   return (
     <main className="flex min-h-screen flex-col bg-[#121214] px-6 text-white">
-      <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-between pb-8 pt-[calc(32px+var(--safe-top))]">
-        <div>
-          <p className="mt-5 text-[14px] font-medium text-[#8E8E93]">FinNote</p>
-        </div>
+            <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-end pb-8 pt-[calc(32px+var(--safe-top))]">
         <form onSubmit={submit} className="flex flex-col gap-6 pb-8">
           <div>
             <p className="text-[13px] font-medium text-[#8E8E93]">Личный финансовый дневник</p>
