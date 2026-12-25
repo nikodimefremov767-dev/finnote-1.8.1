@@ -13,7 +13,6 @@ export function WelcomeScreen({ onComplete }: { onComplete: (name: string) => vo
     <main className="flex min-h-screen flex-col bg-[#121214] px-6 text-white">
       <div className="mx-auto flex w-full max-w-md flex-1 flex-col justify-between pb-8 pt-[calc(32px+var(--safe-top))]">
         <div>
-          <img src="/apple-touch-icon.png" alt="" width={40} height={40} className="rounded-[11px]" />
           <p className="mt-5 text-[14px] font-medium text-[#8E8E93]">FinNote</p>
         </div>
         <form onSubmit={submit} className="flex flex-col gap-6 pb-8">
